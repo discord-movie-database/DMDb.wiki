@@ -1,1 +1,1 @@
-[testtt](/testy)
+[testtt](https://github.com/DumplingsWithToads/IMDb/wiki/testy)
