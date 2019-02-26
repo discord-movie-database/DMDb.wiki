@@ -22,7 +22,7 @@ N/A
 
 ### Response
 
-Returns: release date, runtime, genres, countries, languages, budget, revenue, homepage, vote average, vote count, IMDb ID, TMDb ID.
+Returns: short plot, release date, runtime, genres, countries, languages, budget, revenue, homepage, vote average, vote count, IMDb ID, TMDb ID.
 
 -------------------
 
