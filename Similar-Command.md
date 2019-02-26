@@ -16,7 +16,7 @@ N/A
 ### Example Commands
 `!?similar Thor: Ragnarok`
 
-`!?reviews tt3501632` or `!?reviews t284053` [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
+`!?similar tt3501632` or `!?similar t284053` [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
