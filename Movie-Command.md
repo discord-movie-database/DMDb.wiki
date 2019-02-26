@@ -35,3 +35,7 @@ Command:
 Response:
 
 ![Example Response #1](https://i.imgur.com/yQqvAhY.png)
+
+-------------------
+
+Experiencing an issue with this command? [Click here](https://github.com/Dumblings/DMDb/issues/new/choose) to report it.
