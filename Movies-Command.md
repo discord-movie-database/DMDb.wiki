@@ -28,7 +28,7 @@ or combined `!?movies Spider-Man --page 2 --year 2017`
 
 Returns multiple: movie name, vote average, release date, TMDb ID.
 
-**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command.
+**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
