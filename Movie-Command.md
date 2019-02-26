@@ -1,1 +1,32 @@
-.
+### Description
+Get the primary information about a movie.
+
+-------------------
+
+### Usage
+`<Movie Name, TMDb ID or IMDb ID>` [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+
+-------------------
+
+### Example Commands
+`!?movie Spider-Man: Into the Spider-Verse`
+
+`!?movie tt4633694` or `!?movie t324857` [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
+
+-------------------
+
+### Response
+
+Returns: release date, runtime, genres, countries, languages, budget, revenue, homepage, vote average, vote count, IMDb ID, TMDb ID.
+
+-------------------
+
+### Screenshots
+
+Command:
+
+![Example Command #1](https://i.imgur.com/vmM8jQt.png)
+
+Response:
+
+![Example Response #1](https://i.imgur.com/yQqvAhY.png)
