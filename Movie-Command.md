@@ -3,12 +3,12 @@ Get the primary information about a movie.
 
 -------------------
 
-### Usage
-`<Movie Name, TMDb ID or IMDb ID>` [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+`<Movie Name, TMDb ID or IMDb ID>`
 
 -------------------
 
-### Flags
+### Flags [**??**](https://github.com/Dumblings/DMDb/wiki/Flags)
 N/A
 
 -------------------
