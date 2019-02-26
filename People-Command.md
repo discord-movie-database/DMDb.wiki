@@ -23,6 +23,8 @@ Search for people.
 ### Response
 Returns multiple: person's name, known for, TMDb ID.
 
+**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
+
 -------------------
 
 ### Screenshots
