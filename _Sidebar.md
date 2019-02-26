@@ -13,3 +13,7 @@
      * [Upcoming](https://github.com/Dumblings/DMDb/wiki/Upcoming-Command)
      * [Info](https://github.com/Dumblings/DMDb/wiki/Info-Command)
      * [Config](https://github.com/Dumblings/DMDb/wiki/Config-Command)
+* Other
+     * [ID](https://github.com/Dumblings/DMDb/wiki/ID)
+     * [Usage](https://github.com/Dumblings/DMDb/wiki/Usage)
+     * [Flags](https://github.com/Dumblings/DMDb/wiki/Flags)
