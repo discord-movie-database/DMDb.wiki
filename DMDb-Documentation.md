@@ -1,0 +1,1 @@
+A bot to get information about movies, actors and TV shows. It's perfect for servers with a movie channel.
