@@ -8,6 +8,11 @@ Get the primary information about a movie.
 
 -------------------
 
+### Flags
+N/A
+
+-------------------
+
 ### Example Commands
 `!?movie Spider-Man: Into the Spider-Verse`
 
