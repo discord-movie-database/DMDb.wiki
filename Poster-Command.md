@@ -4,7 +4,7 @@ Get a movie's or TV show's poster.
 -------------------
 
 ### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
-`<Movie Name, Show Name, TMDb ID or IMDb ID>`
+`<Movie Name, TV Show Name, TMDb ID or IMDb ID>`
 
 -------------------
 
