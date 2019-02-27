@@ -18,4 +18,4 @@ Extra options for commands.
 
 `!?poster Dark ++show`
 
-`!?movies tango --page 2`
+`!?movies tango --year 2016`
