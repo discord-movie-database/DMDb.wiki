@@ -3,12 +3,12 @@ Get the primary information about a movie.
 
 -------------------
 
-### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+### Usage [?](https://github.com/Dumblings/DMDb/wiki/Usage)
 `<Movie Name, TMDb ID or IMDb ID>`
 
 -------------------
 
-### Flags [**??**](https://github.com/Dumblings/DMDb/wiki/Flags)
+### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
 N/A
 
 -------------------
@@ -16,7 +16,7 @@ N/A
 ### Example Commands
 `!?movie Spider-Man: Into the Spider-Verse`
 
-`!?movie tt4633694` or `!?movie t324857` [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
+`!?movie tt4633694` or `!?movie t324857` [**?**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
@@ -38,4 +38,4 @@ Response:
 
 -------------------
 
-Experiencing an issue with this command? [Click here](https://github.com/Dumblings/DMDb/issues/new/choose) to report it.
+Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
