@@ -1,4 +1,3 @@
-# Changelog
 Latest Version: **V2.1.1**
 
 ### > Update 09/03/2019
