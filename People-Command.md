@@ -3,12 +3,12 @@ Search for people.
 
 -------------------
 
-### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+### Usage [**?**](https://github.com/Dumblings/DMDb/wiki/Usage)
 `<Person's Name>`
 
 -------------------
 
-### Flags [**??**](https://github.com/Dumblings/DMDb/wiki/Flags)
+### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
 `--page` Get more results.
 
 -------------------
@@ -18,12 +18,12 @@ Search for people.
 
 `!?people Waltz --page 3`
 
+_**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
+
 -------------------
 
 ### Response
 Returns multiple: person's name, known for, TMDb ID.
-
-**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
@@ -32,4 +32,9 @@ N/A
 
 -------------------
 
-Experiencing an issue with this command? [Click here](https://github.com/Dumblings/DMDb/issues/new/choose) to report it.
+### Related Commands
+* [Person](https://github.com/Dumblings/DMDb/wiki/Person-Command)
+
+-------------------
+
+Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
