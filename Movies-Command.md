@@ -3,12 +3,12 @@ Search for movies.
 
 -------------------
 
-### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+### Usage [**?**](https://github.com/Dumblings/DMDb/wiki/Usage)
 `<Movie Name>`
 
 -------------------
 
-### Flags [**??**](https://github.com/Dumblings/DMDb/wiki/Flags)
+### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
 `--page` Get more results.
 
 `--year` Search for movies in a specific year.
@@ -22,18 +22,16 @@ Search for movies.
 
 or combined `!?movies Spider-Man --page 2 --year 2017`
 
+_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
+
 -------------------
 
 ### Response
-
 Returns multiple: movie name, vote average, release date, TMDb ID.
-
-**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
 ### Screenshots
-
 Command:
 
 ![Example Command #1](https://i.imgur.com/sczTeX9.png)
@@ -44,4 +42,9 @@ Response:
 
 -------------------
 
-Experiencing an issue with this command? [Click here](https://github.com/Dumblings/DMDb/issues/new/choose) to report it.
+### Related Commands
+* [Movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command)
+
+-------------------
+
+Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
