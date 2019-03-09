@@ -1,0 +1,1 @@
+[Invite Bot](https://bit.ly/2PXWYLR) **/** [Support Server](https://discord.gg/fwAxQjV) **/** [Wiki Home](https://github.com/Dumblings/DMDb/wiki) **/** [Website](https://dmdb.xyz)
