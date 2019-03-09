@@ -18,6 +18,4 @@
      * [ID](https://github.com/Dumblings/DMDb/wiki/ID)
      * [Flags](https://github.com/Dumblings/DMDb/wiki/Flags)
 
------------------
-
 [**Changelog & Version**](https://github.com/Dumblings/DMDb/wiki/Changelog)
