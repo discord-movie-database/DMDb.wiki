@@ -36,9 +36,9 @@ Response:
 
 -------------------
 
-### ### Related Commands
-### * [Movies](https://github.com/Dumblings/DMDb/wiki/Movies-Command)
+### Related Commands
+* [Movies](https://github.com/Dumblings/DMDb/wiki/Movies-Command)
 
-### -------------------
+-------------------
 
 Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
