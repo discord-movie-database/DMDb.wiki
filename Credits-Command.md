@@ -20,7 +20,7 @@ Get the cast and crew for a movie or TV show.
 
 `!?credits American Horror Story ++show`
 
-_**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)_
+_**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
