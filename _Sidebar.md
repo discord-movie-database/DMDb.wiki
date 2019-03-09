@@ -1,4 +1,4 @@
-* Commands
+* **Commands**
      * [Movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command)
      * [Movies](https://github.com/Dumblings/DMDb/wiki/Movies-Command)
      * [Person](https://github.com/Dumblings/DMDb/wiki/Person-Command)
@@ -13,7 +13,7 @@
      * [Upcoming](https://github.com/Dumblings/DMDb/wiki/Upcoming-Command)
      * [Info](https://github.com/Dumblings/DMDb/wiki/Info-Command)
      * [Config](https://github.com/Dumblings/DMDb/wiki/Config-Command)
-* Other
-     * [ID](https://github.com/Dumblings/DMDb/wiki/ID)
+* **Advanced**
      * [Usage](https://github.com/Dumblings/DMDb/wiki/Usage)
+     * [ID](https://github.com/Dumblings/DMDb/wiki/ID)
      * [Flags](https://github.com/Dumblings/DMDb/wiki/Flags)
