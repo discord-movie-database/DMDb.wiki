@@ -37,7 +37,7 @@ Response:
 -------------------
 
 ### Related Commands
-* [People](https://github.com/Dumblings/DMDb/wiki/Movies-Command)
+* [People](https://github.com/Dumblings/DMDb/wiki/People-Command)
 
 -------------------
 
