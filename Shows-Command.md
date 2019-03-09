@@ -3,12 +3,12 @@ Search for TV shows.
 
 -------------------
 
-### Usage [**??**](https://github.com/Dumblings/DMDb/wiki/Usage)
+### Usage [**?**](https://github.com/Dumblings/DMDb/wiki/Usage)
 `<TV Show Name>`
 
 -------------------
 
-### Flags [**??**](https://github.com/Dumblings/DMDb/wiki/Flags)
+### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
 `--page` Get more results.
 
 `--year` First air year.
@@ -22,13 +22,12 @@ Search for TV shows.
 
 or combined `!?shows Black Mirror --page 3 --year 2014`
 
+_**TIP:** Use the TMDb ID with the [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
+
 -------------------
 
 ### Response
-
 Returns multiple: TV show name, vote average, first air date, TMDb ID.
-
-**TIP:** Use the TMDb ID with the [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**??**](https://github.com/Dumblings/DMDb/wiki/ID)
 
 -------------------
 
@@ -37,4 +36,9 @@ N/A
 
 -------------------
 
-Experiencing an issue with this command? [Click here](https://github.com/Dumblings/DMDb/issues/new/choose) to report it.
+### Related Commands
+* [Show](https://github.com/Dumblings/DMDb/wiki/Show-Command)
+
+-------------------
+
+Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
