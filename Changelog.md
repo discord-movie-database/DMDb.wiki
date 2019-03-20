@@ -1,4 +1,15 @@
-# Latest Version: **V2.1.1**
+# Latest Version: **V2.1.2**
+
+### > Update 20/03/2019
+Version: **V2.1.2**
+
+* Added `airing` command.
+* Added `popular` command with `shows` flag.
+* Removed `upcoming` command.
+* Added `page` and `shows` flags to similar command.
+* Various small response enhancements.
+
+----------------------------
 
 ### > Update 09/03/2019
 Version: **V2.1.1**
