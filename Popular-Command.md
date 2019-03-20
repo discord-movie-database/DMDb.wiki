@@ -9,6 +9,8 @@ N/A
 -------------------
 
 ### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
+`--page` Get more results.
+
 `++show` Get TV shows instead of movies.
 
 -------------------
@@ -16,7 +18,11 @@ N/A
 ### Example Commands
 `!?popular`
 
-`!?popular ++shows`
+`!?popular ++shows` or `!?popular --page 4`
+
+or combined `!?popular ++shows --page 4`
+
+_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) or [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
