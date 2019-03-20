@@ -9,7 +9,9 @@ Get a list of similar movies. Results are assembled by looking at keywords and g
 -------------------
 
 ### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
-N/A
+`--page` Get more results.
+
+`++shows` Get TV shows instead of movies.
 
 -------------------
 
@@ -37,4 +39,4 @@ N/A
 
 -------------------
 
-Documentation for this page is up to date for version **V2.1.0**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
+Documentation for this page is up to date for version **V2.1.2**. [Click here](https://github.com/Dumblings/DMDb/wiki/Changelog) to check the latest version.
