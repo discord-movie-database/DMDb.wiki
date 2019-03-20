@@ -22,12 +22,12 @@ Search for movies.
 
 or combined `!?movies Spider-Man --page 2 --year 2017`
 
-_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
-
 -------------------
 
 ### Response
 Returns multiple: movie name, vote average, release date, TMDb ID.
+
+_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
