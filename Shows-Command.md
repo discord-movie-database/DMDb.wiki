@@ -22,12 +22,12 @@ Search for TV shows.
 
 or combined `!?shows Black Mirror --page 3 --year 2014`
 
-_**TIP:** Use the TMDb ID with the [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
-
 -------------------
 
 ### Response
 Returns multiple: TV show name, vote average, first air date, TMDb ID.
+
+_**TIP:** Use the TMDb ID with the [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
