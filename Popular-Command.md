@@ -22,13 +22,13 @@ N/A
 
 or combined `!?popular ++shows --page 4`
 
-_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) or [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
-
 -------------------
 
 ### Response
 Returns multiple: movie name, vote average, release date, TMDb ID.
 OR Returns multiple: tv show name, vote average, first air date, TMDb ID.
+
+_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) or [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
