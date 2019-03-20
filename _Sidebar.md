@@ -6,6 +6,7 @@
      * [Show](https://github.com/Dumblings/DMDb/wiki/Show-Command)
      * [Shows](https://github.com/Dumblings/DMDb/wiki/Shows-Command)
      * [Poster](https://github.com/Dumblings/DMDb/wiki/Poster-Command)
+     * [Airing](https://github.com/Dumblings/DMDb/wiki/Airing-Command)
      * [Credits](https://github.com/Dumblings/DMDb/wiki/Credits-Command)
      * [Reviews](https://github.com/Dumblings/DMDb/wiki/Reviews-Command)
      * [Similar](https://github.com/Dumblings/DMDb/wiki/Similar-Command)
