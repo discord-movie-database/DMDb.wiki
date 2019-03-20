@@ -18,12 +18,12 @@ N/A
 
 `!?similar tt3501632` or `!?similar t284053` [**?**](https://github.com/Dumblings/DMDb/wiki/ID)
 
-_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
-
 -------------------
 
 ### Response
 Returns multiple: movie's name, release date, vote average, TMDb ID.
+
+_**TIP:** Use the TMDb ID with the [movie](https://github.com/Dumblings/DMDb/wiki/Movie-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
