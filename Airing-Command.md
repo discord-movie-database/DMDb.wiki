@@ -23,6 +23,8 @@ N/A
 ### Response
 Returns multiple: tv show name, release date, vote average, TMDb ID.
 
+_**TIP:** Use the TMDb ID with the [show](https://github.com/Dumblings/DMDb/wiki/Show-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
+
 -------------------
 
 ### Screenshots
