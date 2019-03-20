@@ -18,12 +18,12 @@ Search for people.
 
 `!?people Waltz --page 3`
 
-_**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
-
 -------------------
 
 ### Response
 Returns multiple: person's name, known for, TMDb ID.
+
+_**TIP:** Use the TMDb ID with the [person](https://github.com/Dumblings/DMDb/wiki/Person-Command) command. [**?**](https://github.com/Dumblings/DMDb/wiki/ID)_
 
 -------------------
 
