@@ -11,7 +11,7 @@ N/A
 ### Flags [**?**](https://github.com/Dumblings/DMDb/wiki/Flags)
 `--page` Get more results.
 
-`++show` Get TV shows instead of movies.
+`++shows` Get TV shows instead of movies.
 
 -------------------
 
