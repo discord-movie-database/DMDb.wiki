@@ -10,7 +10,7 @@
      * [Reviews](https://github.com/Dumblings/DMDb/wiki/Reviews-Command)
      * [Similar](https://github.com/Dumblings/DMDb/wiki/Similar-Command)
      * [Trailer](https://github.com/Dumblings/DMDb/wiki/Trailer-Command)
-     * [Upcoming](https://github.com/Dumblings/DMDb/wiki/Upcoming-Command)
+     * [Popular](https://github.com/Dumblings/DMDb/wiki/Popular-Command)
      * [Info](https://github.com/Dumblings/DMDb/wiki/Info-Command)
      * [Config](https://github.com/Dumblings/DMDb/wiki/Config-Command)
 * **Advanced**
